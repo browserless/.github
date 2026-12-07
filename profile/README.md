@@ -2,21 +2,28 @@
 
 <div align="center">
   <a href="https://browserless.io" align="center">
-    <center align="center">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/browserless/browserless/refs/heads/main/assets/logo-white.svg" width="600">
-        <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/browserless/browserless/refs/heads/main/assets/logo.svg" width="600">
-        <img src="./assets/logo.svg" alt="Browserless logo" width="600">
-      </picture>
-    </center>
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/browserless/browserless/refs/heads/main/assets/logo-white.svg" width="600">
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/browserless/browserless/refs/heads/main/assets/logo.svg" width="600">
+      <img src="https://raw.githubusercontent.com/browserless/browserless/refs/heads/main/assets/logo.svg" alt="Browserless logo" width="600">
+    </picture>
   </a>
   <br>
-  <h3 align="center"><center>Deploy headless browsers in Docker. Run on our cloud or bring your own.</center></h3>
-  <br>
-  <center>
-    <p align="center">
-      <a href="https://trendshift.io/repositories/4378" target="_blank"><img src="https://trendshift.io/api/badge/repositories/4378" alt="browserless%2Fbrowserless | Trendshift" style="width: 250px; height: 55px;" width="250" height="55"/></a>
-    </p>
+  <h3 align="center">Headless browsers for Puppeteer, Playwright and AI agents</h3>
+  <p align="center">
+    Open-source and self-hostable with Docker, or run on our cloud with stealth, CAPTCHA solving and proxies built in.
+  </p>
+  <p align="center">
+    <a href="https://www.browserless.io/"><img src="https://img.shields.io/badge/Get_a_free_API_key-4A90E2?style=for-the-badge" alt="Get a free API key" /></a>
+    &nbsp;
+    <a href="https://docs.browserless.io/"><img src="https://img.shields.io/badge/Read_the_docs-5C6AC4?style=for-the-badge" alt="Read the docs" /></a>
+    &nbsp;
+    <a href="https://github.com/browserless/browserless"><img src="https://img.shields.io/badge/Self--host_with_Docker-2496ED?style=for-the-badge" alt="Self-host with Docker" /></a>
+  </p>
+  <p align="center">
+    <a href="https://trendshift.io/repositories/4378" target="_blank"><img src="https://trendshift.io/api/badge/repositories/4378" alt="browserless%2Fbrowserless | Trendshift" style="width: 250px; height: 55px;" width="250" height="55"/></a>
+  </p>
+  <p align="center">
     <!--
       Docker pulls badge.
       `browserless-docker-pulls.netlify.app/pulls` is browserless's own in-house
@@ -28,218 +35,114 @@
       swap this for shields.io's native `https://img.shields.io/docker/pulls/browserless/chrome`
       badge (single repo) instead.
     -->
-    <a href="https://github.com/orgs/browserless/packages">
-      <img src="https://img.shields.io/endpoint?url=https://browserless-docker-pulls.netlify.app/pulls&style=flat-square" alt="Docker pulls" />
-    </a>
-    <a href="https://github.com/browserless/browserless/tags">
-      <img src="https://img.shields.io/github/package-json/v/browserless/browserless" alt="Version" />
-    </a>
-  </center>
-  <br>
-  <center>
-    <img src="https://github.com/browserless/browserless/actions/workflows/docker-chromium.yml/badge.svg" alt="Chromium build" />
-    <img src="https://github.com/browserless/browserless/actions/workflows/docker-firefox.yml/badge.svg" alt="Firefox build" />
-    <img src="https://github.com/browserless/browserless/actions/workflows/docker-webkit.yml/badge.svg" alt="Webkit build" />
-    <img src="https://github.com/browserless/browserless/actions/workflows/docker-edge.yml/badge.svg" alt="Edge build" />
-    <img src="https://github.com/browserless/browserless/actions/workflows/docker-multi.yml/badge.svg" alt="Mulltibrowser build" />
-  </center>
-  <br>
-  <hr>
-  <br>
+    <a href="https://github.com/orgs/browserless/packages"><img src="https://img.shields.io/endpoint?url=https://browserless-docker-pulls.netlify.app/pulls&style=flat-square" alt="Docker pulls" /></a>
+    <a href="https://github.com/browserless/browserless/tags"><img src="https://img.shields.io/github/package-json/v/browserless/browserless?style=flat-square" alt="Version" /></a>
+    <a href="https://github.com/browserless/browserless"><img src="https://img.shields.io/github/stars/browserless/browserless?style=flat-square" alt="GitHub stars" /></a>
+  </p>
 </div>
 
-> [!NOTE]
-> Looking to bypass bot detectors and solve captchas? [We would recommend using BrowserQL as our stealthiest option](https://www.browserless.io/feature/browserql).
+---
 
-Browserless allows remote clients to connect and execute headless work, all inside of docker. It supports the standard, unforked Puppeteer and Playwright libraries, as well offering REST-based APIs for common actions like data collection, PDF generation and more.
+Browserless runs headless Chrome, Firefox and WebKit for you. Connect with unforked Puppeteer or Playwright over WebSocket, call REST endpoints for screenshots, PDFs and scraping, or give an AI agent a browser over MCP. It handles fonts, crashes, session queueing and scaling, and the cloud adds bot-detection handling on top. More than 2,000 teams use it.
 
-We take care of common issues such as missing system-fonts, missing external libraries, and performance improvements, along with edge-cases like downloading files and managing sessions. For details, check out the documentation site built into the project which includes Open API docs.
+**[Start free](https://www.browserless.io/)** with 1,000 units a month. No card required.
 
-If you've been struggling to deploy headless browsers without running into issues or bloated resource requirements, then Browserless was built for you. Run the browsers in [our cloud](https://browserless.io/) or your own, [free for non-commercial uses](https://github.com/browserless/browserless#licensing).
+## Choose how you connect
 
-## Table of Contents
+| You want to… | Use | Start here |
+| --- | --- | --- |
+| Give Claude, Cursor or any MCP client a browser | **MCP server** | [`browserless-mcp`](https://github.com/browserless/browserless-mcp) · [Setup](https://docs.browserless.io/mcp/browserless-mcp-server/setup) |
+| Hand off a task in plain language and get JSON back | **Browser agent** | [Agent docs](https://docs.browserless.io/mcp/browser-agent) · [Agent API](https://docs.browserless.io/rest-apis/agent-run) |
+| Write new automation in TypeScript or Python | **BAP SDK** (recommended) | [BAP quickstart](https://docs.browserless.io/bap/getting-started) · [`bap-py`](https://github.com/browserless/bap-py) |
+| Keep your Puppeteer or Playwright code and change one line | **Browsers as a Service** | [BaaS quickstart](https://docs.browserless.io/baas/quick-start) |
+| Build and test queries in a browser IDE | **BrowserQL** | [BrowserQL quickstart](https://docs.browserless.io/browserql/getting-started) |
+| Screenshot, PDF, scrape, crawl, search or unblock with one HTTP call | **REST APIs** | [REST quickstart](https://docs.browserless.io/rest-apis/quick-start) |
+| Run everything on your own servers | **Self-hosted** | [`browserless`](https://github.com/browserless/browserless) · [`helm-charts`](https://github.com/browserless/helm-charts) |
+| Manage profiles, sessions and the agent from a terminal | **CLI** | [`browserless-cli`](https://github.com/browserless/browserless-cli) |
 
-- [External links](#external-links)
-- [Features](#features)
-- [How it works](#how-it-works)
-  - [Docker](#docker)
-  - [Hosting Providers](#hosting-providers)
-  - [Puppeteer](#puppeteer)
-  - [Playwright](#playwright)
-- [Extending (NodeJS SDK)](#extending-nodejs-sdk)
-- [Debugger](#debugger)
-  - [Install debugger](#install-debugger)
-- [Usage with other libraries](#usage-with-other-libraries)
-- [Motivations](#motivations)
-- [Licensing](#licensing)
+Not sure which fits? See [Choosing an API](https://docs.browserless.io/overview/comparison).
 
-## External links
+## Quick start
 
-1. [Full documentation site](https://docs.browserless.io/)
-2. [Live Debugger (using browserless.io)](https://browserless.io/account/debugger/)
-3. [Docker](https://github.com/browserless/browserless/pkgs/container/chromium)
+**Point an MCP client at the hosted server**
 
-## Features
-
-### General
-
-- Parallelism and request-queueing are built-in + configurable.
-- Fonts and emoji's working out-of-the-box.
-- Debug Viewer for actively viewing/debugging running sessions.
-- An interactive puppeteer debugger, so you can see what the headless browser is doing and use its DevTools.
-- Works with unforked Puppeteer and Playwright.
-- Configurable session timers and health-checks to keep things running smoothly.
-- Error tolerant: if Chrome dies it won't.
-- Support for running and development on Apple's M1 machines
-
-### Cloud-only
-
-Our [cloud accounts](https://www.browserless.io/pricing/) include all the general features plus extras, such as:
-
-- [BrowserQL](https://www.browserless.io/feature/browserql) — stealth scraping & captcha solving
-- [Hybrid automations](https://docs.browserless.io/baas/interactive-browser-sessions/hybrid-automation) — interactive login streaming
-- Persistent Sessions & Session Replay
-- Chrome Extensions & Advanced Stealth Routes
-- [REST APIs](https://www.browserless.io/feature/rest-apis) — scrape, crawl, map, search, PDFs, Lighthouse
-- Inbuilt [residential proxy](https://www.browserless.io/blog/residential-proxying/)
-- MCP Server & Webhook Integrations
-
-## How it works
-
-Browserless listens for both incoming websocket requests, generally issued by most libraries, as well as pre-build REST APIs to do common functions (PDF generation, images and so on). When a websocket connects to Browserless it starts Chrome and proxies your request into it. Once the session is done then it closes and awaits for more connections. Some libraries use Chrome's HTTP endpoints, like `/json` to inspect debug-able targets, which Browserless also supports.
-
-You still execute the script itself which gives you total control over what library you want to choose and when to do upgrades. This also comes with the benefit of keep your code proprietary and able to run on numerous platforms. We simply take care of all the browser-aspects and offer a management layer on top of the browser.
-
-### Docker
-
-> [!TIP]
-> See more options on our [full documentation site](https://docs.browserless.io/baas/docker/quickstart).
-
-1. `docker run -p 3000:3000 ghcr.io/browserless/chromium`
-2. Visit `http://localhost:3000/docs` to see the documentation site.
-3. See more at our [docker package](https://github.com/browserless/browserless/pkgs/container/base).
-
-### Hosting Providers
-
-We offer a first-class hosted product located [here](https://browserless.io). Alternatively you can host this image on just about any major platform that offers hosting for docker. Our hosted service takes care of all the machine provisioning, notifications, dashboards and monitoring plus more:
-
-- Easily upgrade and toggle between versions at the press of a button. No managing repositories and other code artifacts.
-- Never need to update or pull anything from docker. There's literally zero software to install to get started.
-- Scale your consumption up or down with different plans. We support up to thousands of concurrent sessions at a given time.
-
-If you're interested in using this image for commercial aspects, then please read the below section on licensing.
-
-### Puppeteer
-
-Puppeteer allows you to specify a remote location for chrome via the `browserWSEndpoint` option. Setting this for Browserless is a single line of code change.
-
-**Before**
-
-```js
-const browser = await puppeteer.launch();
+```json
+{
+  "mcpServers": {
+    "browserless": {
+      "url": "https://mcp.browserless.io/mcp?token=YOUR_API_TOKEN"
+    }
+  }
+}
 ```
 
-**After**
+**Connect an existing Puppeteer script**
 
 ```js
+import puppeteer from 'puppeteer-core';
+
 const browser = await puppeteer.connect({
-  browserWSEndpoint: 'ws://localhost:3000',
+  browserWSEndpoint: 'wss://production-sfo.browserless.io?token=YOUR_API_TOKEN',
 });
 ```
 
-### Playwright
-
-We support running with playwright via their browser's remote connection protocols interface out of the box. Just make sure that your Docker image, playwright browser type _and_ endpoint match:
-
-**Before**
-
-```js
-import pw from 'playwright';
-const browser = await pw.firefox.launch();
-```
-
-**After**
+**Run it yourself with Docker**
 
 ```sh
-docker run -p 3000:3000 ghcr.io/browserless/firefox
-# or ghcr.io/browserless/multi for all the browsers
+docker run -p 3000:3000 ghcr.io/browserless/chromium
 ```
 
-```js
-import pw from 'playwright-core';
+Then open `http://localhost:3000/docs`. Images are also available for Firefox, WebKit, Edge, and all browsers at once (`ghcr.io/browserless/multi`).
 
-const browser = await pw.firefox.connect(
-  'ws://localhost:3000/firefox/playwright',
-);
-```
+## What the cloud adds
 
-After that, the rest of your code remains the same with no other changes required.
+Every [cloud plan](https://www.browserless.io/pricing), including the free one, runs on top of the open-source core and adds:
 
-## Extending (NodeJS SDK)
+- **Stealth and CAPTCHA solving** for Cloudflare, reCAPTCHA, hCaptcha, Turnstile and other challenges
+- **Residential and datacenter proxies** with country targeting
+- **Authenticated profiles**: sign in once and reuse the session across every run, with no credentials in your code
+- **Hosted browser agent** that runs multi-step tasks to completion
+- **Persistent sessions, reconnects and session replay**
+- **Hybrid automation**: stream a live session so a person can step in, for example to log in
+- **Chrome extensions**, plus Chrome, Firefox and WebKit
+- **Endpoints in San Francisco, London and Amsterdam**, scaling to thousands of concurrent browsers
+- **[Skill catalog](https://www.browserless.io/skills)** of site-specific automation skills for agents
 
-Browserless comes with built-in extension capabilities, and allows for extending nearly any aspect of the system (for Version 2+). For more details on how to write your own routes, build docker images, and more, [see our SDK README.md](/bin/scaffold/README.md) or simply run "npx @browserless.io/browserless create" in a terminal and follow the onscreen prompts.
+## Repositories
 
-## Debugger
+**Core**
 
-You can install a first-party interactive debugger for Browserless, that makes writing scripts faster and interactive. You can take advantage of things like `debugger;` calls and the page's console output to see what's happening on the page while your script is running. All of the Chrome devtools are there at your disposal.
+- [`browserless`](https://github.com/browserless/browserless): the open-source headless browser server. Docker images for Chromium, Firefox, WebKit and Edge.
+- [`helm-charts`](https://github.com/browserless/helm-charts): deploy Browserless on Kubernetes.
+- [`browserless-cli`](https://github.com/browserless/browserless-cli): sign in, capture browser profiles, run the agent and set up coding agents from your terminal.
+- [`bap-py`](https://github.com/browserless/bap-py): Python client for the Browser Automation Protocol (BAP).
 
-![Browserless debugger](https://raw.githubusercontent.com/browserless/browserless/refs/heads/main/assets/debugger.png)
+**AI agents and integrations**
 
-A small list of features includes:
+- [`browserless-mcp`](https://github.com/browserless/browserless-mcp): official MCP server, hosted at `mcp.browserless.io` or run locally.
+- [`claude-plugin`](https://github.com/browserless/claude-plugin): Browserless plugin for Claude Code.
+- [`cursor-mcp-plugin`](https://github.com/browserless/cursor-mcp-plugin): Browserless for Cursor agents.
+- [`gemini-extension`](https://github.com/browserless/gemini-extension): Gemini CLI extension for the REST APIs.
+- [`n8n-nodes-browserless-api`](https://github.com/browserless/n8n-nodes-browserless-api): n8n community node.
+- [`dify-plugin`](https://github.com/browserless/dify-plugin): Dify plugin.
+- [`openshell`](https://github.com/browserless/openshell): provider profiles for NVIDIA OpenShell and NemoClaw.
 
-- Running `debugger;` and `console.log` calls
-- Errors in the script are caught and show up in the console tab
-- DOM inspection, watch network requests, and even see how the page is rendering
-- Exporting you debugging script as a Node project
-- Everything included in Chrome DevTools
+**Examples and starters**
 
-### Install debugger
+- [`examples`](https://github.com/browserless/examples): runnable code for common use cases.
+- [`video-examples`](https://github.com/browserless/video-examples): code from our [YouTube videos](https://www.youtube.com/@browserless).
+- Framework examples for the MCP server: [`browserless-langchain`](https://github.com/browserless/browserless-langchain), [`browserless-llamaindex`](https://github.com/browserless/browserless-llamaindex), [`browserless-agno`](https://github.com/browserless/browserless-agno), [`mastra-cookbook`](https://github.com/browserless/mastra-cookbook), [`bolt-diy-browserless-mcp-starter`](https://github.com/browserless/bolt-diy-browserless-mcp-starter).
 
-Installing the debugger is as simple as running the `install:debugger` script _after_ the project has been built. This way:
+**Benchmarks**
 
-```sh
-$ npm run build
-$ npm run install:debugger
-```
+- [`browser-benchmark`](https://github.com/browserless/browser-benchmark): open, reproducible benchmark of cloud browser and browser-agent providers.
+- [`benchmarks`](https://github.com/browserless/benchmarks): benchmarks against other providers.
+- [`stealth-bench-v2`](https://github.com/browserless/stealth-bench-v2) and [`stealth-browser-fingerprint-benchmark`](https://github.com/browserless/stealth-browser-fingerprint-benchmark): public stealth benchmarks rerun against Browserless.
 
-You will then see the debugger url during the startup process.
+## Open source and licensing
 
-```log
----------------------------------------------------------
-| browserless.io
-| To read documentation and more, load in your browser:
-|
-| OpenAPI: http://localhost:3000/docs
-| Full Documentation: https://docs.browserless.io/
-| Debbuger: http://localhost:3000/debugger/?token=6R0W53R135510
----------------------------------------------------------
-```
+The [`browserless`](https://github.com/browserless/browserless) server is available under SSPL-1.0 and is free for non-commercial use. To use it in a closed-source product, service or CI system, [get a commercial license](https://www.browserless.io/contact), or use the [cloud](https://www.browserless.io/), where licensing is included. See the [licensing section](https://github.com/browserless/browserless#licensing) for details.
 
-## Usage with other libraries
+## Links
 
-Most libraries allow you to specify a remote instance of Chrome to interact with. They are either looking for a websocket endpoint, a host and port, or some address. Browserless supports these by default, however if you're having issues please make an issue in this project and we'll try and work with the library authors to get them integrated with browserless. Please note that in V2 we no longer support selenium or webdriver integrations.
-
-You can find a much larger list of supported libraries [on our documentation site](https://docs.browserless.io/libraries/puppeteer).
-
-## Motivations
-
-Running Chrome on lambda or on your own is a fantastic idea but in practice is quite challenging in production. You're met with pretty tough cloud limits, possibly building Chrome yourself, and then dealing with odd invocation issues should everything else go ok. A lot of issues in various repositories are due to just challenges of getting Chrome running smoothly in AWS (see [here](https://github.com/GoogleChrome/puppeteer/issues?q=is%3Aissue+is%3Aopen+sort%3Acomments-desc)). You can see for yourself by going to nearly any library and sorting issues by most commented.
-
-Getting Chrome running well in docker is also a challenge as there's quiet a few packages you need in order to get Chrome running. Once that's done then there's still missing fonts, getting libraries to work with it, and having limitations on service reliability. This is also ignoring CVEs, access-controls, and scaling strategies.
-
-All of these issues prompted us to build a first-class image and workflow for interacting with Chrome in a more streamlined way. With Browserless you never have to worry about fonts, extra packages, library support, security, or anything else. It just works reliably like any other modern web service. On top of that it comes with a prescribed approach on how you interact with Chrome, which is through socket connections (similar to a database or any other external appliance). What this means is that you get the ability to drive Chrome remotely without having to do updates/releases to the thing that runs Chrome since it's divorced from your application.
-
-## Licensing
-
-SPDX-License-Identifier: SSPL-1.0 OR Browserless Commercial License.
-
-If you want to use Browserless to build commercial sites, applications, or in a continuous-integration system that's closed-source then you'll need to purchase a commercial license. This allows you to keep your software proprietary whilst still using browserless. [You can purchase a commercial license here](https://www.browserless.io/contact). A commercial license grants you:
-
-- Priority support on issues and features.
-- On-premise running as well as running on public cloud providers for commercial/CI purposes for proprietary systems.
-- Ability to modify the source (forking) for your own purposes.
-- A new admin user-interface.
-
-Not only does it grant you a license to run such a critical piece of infrastructure, but you are also supporting further innovation in this space and our ability to contribute to it.
-
-If you are creating an open source application under a license compatible with the Server Side License 1.0, you may use Browserless under those terms.
+[Website](https://www.browserless.io/) · [Docs](https://docs.browserless.io/) · [Pricing](https://www.browserless.io/pricing) · [Blog](https://www.browserless.io/blog) · [YouTube](https://www.youtube.com/@browserless) · [Status](https://status.browserless.io/) · [Trust Center](https://www.browserless.io/trust) · [Contact](https://www.browserless.io/contact)
