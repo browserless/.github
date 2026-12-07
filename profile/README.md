@@ -78,7 +78,8 @@ You still own your script. You still control your code. We just make sure the Br
   - [Puppeteer](#puppeteer)
   - [Playwright](#playwright)
   - [AI agents (MCP)](#ai-agents-mcp)
-  - [Python](#python)
+  - [BAP SDK (TypeScript and Python)](#bap-sdk-typescript-and-python)
+  - [CLI](#cli)
 - [Usage with other libraries](#usage-with-other-libraries)
 - [More from Browserless](#more-from-browserless)
 - [Licensing](#licensing)
@@ -105,15 +106,15 @@ You still own your script. You still control your code. We just make sure the Br
 
 Our [cloud accounts](https://www.browserless.io/pricing/) include all the general features plus extras, such as:
 
-- [BrowserQL](https://www.browserless.io/feature/browserql) — stealth scraping & captcha solving
-- [Browser agent](https://docs.browserless.io/mcp/browser-agent) — hand off a task in plain language and get structured results back
-- Authenticated profiles — sign in once and reuse the session across runs
-- [Hybrid automations](https://docs.browserless.io/baas/interactive-browser-sessions/hybrid-automation) — interactive login streaming
-- Persistent Sessions & Session Replay
-- Chrome Extensions & Advanced Stealth Routes
-- [REST APIs](https://www.browserless.io/feature/rest-apis) — scrape, crawl, map, search, PDFs, Lighthouse
-- Inbuilt [residential proxy](https://www.browserless.io/blog/residential-proxying/)
-- MCP Server & Webhook Integrations
+- [BrowserQL](https://www.browserless.io/feature/browserql-browser-automation-tool) — stealth scraping & captcha solving ([docs](https://docs.browserless.io/browserql/getting-started))
+- [Browser agent](https://www.browserless.io/feature/browser-agent) — hand off a task in plain language and get structured results back ([docs](https://docs.browserless.io/mcp/browser-agent))
+- [Authenticated profiles](https://www.browserless.io/feature/browser-authentication) — sign in once and reuse the session across runs ([docs](https://docs.browserless.io/baas/features/authenticated-profiles))
+- [Hybrid automations](https://www.browserless.io/feature/hybrid-automations) — interactive login streaming ([docs](https://docs.browserless.io/baas/interactive-browser-sessions/hybrid-automation))
+- [Persistent Sessions](https://www.browserless.io/feature/persisting-sessions) ([docs](https://docs.browserless.io/baas/session-management/persisting-state)) & [Session Replay](https://www.browserless.io/feature/session-replay) ([docs](https://docs.browserless.io/baas/monitor-sessions/session-replay))
+- [Chrome Extensions](https://www.browserless.io/feature/browser-extensions) ([docs](https://docs.browserless.io/baas/features/browser-extensions)) & [Advanced Stealth Routes](https://www.browserless.io/feature/bypass-bot-detection) ([docs](https://docs.browserless.io/baas/bot-detection/stealth))
+- [REST APIs](https://www.browserless.io/feature/rest-apis) — scrape, crawl, map, search, PDFs, Lighthouse ([docs](https://docs.browserless.io/rest-apis/intro))
+- Inbuilt residential proxy ([docs](https://docs.browserless.io/baas/bot-detection/proxies))
+- [MCP Server](https://www.browserless.io/feature/mcp-browser-automation) ([docs](https://docs.browserless.io/mcp/browserless-mcp-server/setup)) & Webhook Integrations
 
 ## 🚢 Customisable Deployment Options
 
@@ -261,9 +262,24 @@ Give Claude, Cursor, VS Code or any other MCP client a browser by pointing it at
 
 See the [MCP setup guide](https://docs.browserless.io/mcp/browserless-mcp-server/setup) for per-client instructions.
 
-### Python
+### BAP SDK (TypeScript and Python)
 
-Using Python? [`bap-py`](https://github.com/browserless/bap-py) gives you Playwright-style async and sync APIs, including residential proxies and CAPTCHA solving: `pip install browserless-bap`. See the [BAP quickstart](https://docs.browserless.io/bap/getting-started).
+BAP (Browser Automation Protocol) is our MIT-licensed SDK and the recommended way to write new automation. It gives you typed APIs with stealth routes, residential proxies and CAPTCHA solving built in:
+
+```sh
+npm install @browserless.io/bap-ts   # TypeScript
+pip install browserless-bap          # Python
+```
+
+The Python client is open source at [`bap-py`](https://github.com/browserless/bap-py). See the [BAP quickstart](https://docs.browserless.io/bap/getting-started) to run your first session.
+
+### CLI
+
+The open-source [Browserless CLI](https://github.com/browserless/browserless-cli) (MIT) lets you sign in, capture and manage browser profiles, run the hosted agent and set up coding agents from your terminal:
+
+```sh
+npm install -g @browserless.io/cli
+```
 
 ## Usage with other libraries
 
@@ -274,10 +290,10 @@ You can find a much larger list of supported libraries [on our documentation sit
 ## More from Browserless
 
 - [`browserless-mcp`](https://github.com/browserless/browserless-mcp): official MCP server for Claude, Cursor, VS Code and other MCP clients.
-- [`browserless-cli`](https://github.com/browserless/browserless-cli): manage profiles, sessions and the browser agent from your terminal.
+- [`browserless-cli`](https://github.com/browserless/browserless-cli) (open source, MIT): manage profiles, sessions and the browser agent from your terminal.
 - [Server SDK](https://github.com/browserless/browserless/blob/main/bin/scaffold/README.md): extend Browserless with your own routes and build custom Docker images (`npx @browserless.io/browserless create`).
 - [`helm-charts`](https://github.com/browserless/helm-charts): deploy Browserless on Kubernetes.
-- [`bap-py`](https://github.com/browserless/bap-py): Python client for the Browser Automation Protocol (BAP).
+- [`bap-py`](https://github.com/browserless/bap-py) (open source, MIT): Python client for the Browser Automation Protocol (BAP).
 - Plugins and integrations: [Claude Code](https://github.com/browserless/claude-plugin), [Cursor](https://github.com/browserless/cursor-mcp-plugin), [Gemini CLI](https://github.com/browserless/gemini-extension), [n8n](https://github.com/browserless/n8n-nodes-browserless-api), [Dify](https://github.com/browserless/dify-plugin).
 - [`examples`](https://github.com/browserless/examples): runnable code for common use cases.
 - [`browser-benchmark`](https://github.com/browserless/browser-benchmark): open, reproducible benchmark of cloud browser providers.
