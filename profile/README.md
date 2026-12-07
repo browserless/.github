@@ -90,6 +90,27 @@ You still own your script. You still control your code. We just make sure the Br
 2. Playgrounds (using browserless.io): the [Live Debugger](https://www.browserless.io/feature/live-debugger) for Puppeteer and Playwright, the [BrowserQL IDE](https://www.browserless.io/feature/browserql-browser-automation-tool) ([docs](https://docs.browserless.io/browserql/using-the-ide/ide-features)), and the [REST API Playground](https://docs.browserless.io/rest-apis/api-playground)
 3. [Docker](https://github.com/browserless/browserless/pkgs/container/chromium)
 
+**Live Debugger:** write and run Puppeteer or Playwright scripts while you watch the browser and inspect it with DevTools.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/live-debugger-dark.png">
+  <img src="assets/live-debugger-light.png" alt="Live Debugger running a Puppeteer scrape script, with the live browser view and the JSON result" width="800">
+</picture>
+
+**BrowserQL IDE:** write BrowserQL queries, run them, and watch the session alongside the results.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/browserql-ide-dark.png">
+  <img src="assets/browserql-ide-light.png" alt="BrowserQL IDE showing a query, the session viewer and the JSON results" width="800">
+</picture>
+
+**REST API Playground:** build a REST API request, run it, and copy it as a cURL command.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/rest-api-playground-dark.png">
+  <img src="assets/rest-api-playground-light.png" alt="REST API Playground showing a smart-scrape request, its cURL command and the HTML response" width="800">
+</picture>
+
 ## Features
 
 ### General
