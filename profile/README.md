@@ -75,14 +75,11 @@ You still own your script. You still control your code. We just make sure the Br
 - [Customisable Deployment Options](#-customisable-deployment-options)
 - [How it works](#how-it-works)
   - [Docker](#docker)
-  - [Hosting Providers](#hosting-providers)
   - [Puppeteer](#puppeteer)
   - [Playwright](#playwright)
-- [Extending (NodeJS SDK)](#extending-nodejs-sdk)
-- [Debugger](#debugger)
-  - [Install debugger](#install-debugger)
+  - [AI agents (MCP)](#ai-agents-mcp)
+  - [Python](#python)
 - [Usage with other libraries](#usage-with-other-libraries)
-- [Motivations](#motivations)
 - [More from Browserless](#more-from-browserless)
 - [Licensing](#licensing)
 
@@ -103,7 +100,6 @@ You still own your script. You still control your code. We just make sure the Br
 - Works with unforked Puppeteer and Playwright.
 - Configurable session timers and health-checks to keep things running smoothly.
 - Error tolerant: if Chrome dies it won't.
-- Support for running and development on Apple's M1 machines
 
 ### Cloud-only
 
@@ -203,16 +199,6 @@ You still execute the script itself which gives you total control over what libr
 2. Visit `http://localhost:3000/docs` to see the documentation site.
 3. See more at our [docker package](https://github.com/browserless/browserless/pkgs/container/base).
 
-### Hosting Providers
-
-We offer a first-class hosted product located [here](https://browserless.io). Alternatively you can host this image on just about any major platform that offers hosting for docker. Our hosted service takes care of all the machine provisioning, notifications, dashboards and monitoring plus more:
-
-- Easily upgrade and toggle between versions at the press of a button. No managing repositories and other code artifacts.
-- Never need to update or pull anything from docker. There's literally zero software to install to get started.
-- Scale your consumption up or down with different plans. We support up to thousands of concurrent sessions at a given time.
-
-If you're interested in using this image for commercial aspects, then please read the below section on licensing.
-
 ### Puppeteer
 
 Puppeteer allows you to specify a remote location for chrome via the `browserWSEndpoint` option. Setting this for Browserless is a single line of code change.
@@ -259,45 +245,25 @@ const browser = await pw.firefox.connect(
 
 After that, the rest of your code remains the same with no other changes required.
 
-## Extending (NodeJS SDK)
+### AI agents (MCP)
 
-Browserless comes with built-in extension capabilities, and allows for extending nearly any aspect of the system (for Version 2+). For more details on how to write your own routes, build docker images, and more, [see our SDK README.md](https://github.com/browserless/browserless/blob/main/bin/scaffold/README.md) or simply run "npx @browserless.io/browserless create" in a terminal and follow the onscreen prompts.
+Give Claude, Cursor, VS Code or any other MCP client a browser by pointing it at our hosted [MCP server](https://github.com/browserless/browserless-mcp). It can search, scrape, crawl and drive pages, with stealth and CAPTCHA solving handled for it:
 
-## Debugger
-
-You can install a first-party interactive debugger for Browserless, that makes writing scripts faster and interactive. You can take advantage of things like `debugger;` calls and the page's console output to see what's happening on the page while your script is running. All of the Chrome devtools are there at your disposal.
-
-![Browserless debugger](https://raw.githubusercontent.com/browserless/browserless/refs/heads/main/assets/debugger.png)
-
-A small list of features includes:
-
-- Running `debugger;` and `console.log` calls
-- Errors in the script are caught and show up in the console tab
-- DOM inspection, watch network requests, and even see how the page is rendering
-- Exporting you debugging script as a Node project
-- Everything included in Chrome DevTools
-
-### Install debugger
-
-Installing the debugger is as simple as running the `install:debugger` script _after_ the project has been built. This way:
-
-```sh
-$ npm run build
-$ npm run install:debugger
+```json
+{
+  "mcpServers": {
+    "browserless": {
+      "url": "https://mcp.browserless.io/mcp?token=YOUR_API_TOKEN"
+    }
+  }
+}
 ```
 
-You will then see the debugger url during the startup process.
+See the [MCP setup guide](https://docs.browserless.io/mcp/browserless-mcp-server/setup) for per-client instructions.
 
-```log
----------------------------------------------------------
-| browserless.io
-| To read documentation and more, load in your browser:
-|
-| OpenAPI: http://localhost:3000/docs
-| Full Documentation: https://docs.browserless.io/
-| Debugger: http://localhost:3000/debugger/?token=6R0W53R135510
----------------------------------------------------------
-```
+### Python
+
+Using Python? [`bap-py`](https://github.com/browserless/bap-py) gives you Playwright-style async and sync APIs, including residential proxies and CAPTCHA solving: `pip install browserless-bap`. See the [BAP quickstart](https://docs.browserless.io/bap/getting-started).
 
 ## Usage with other libraries
 
@@ -305,18 +271,11 @@ Most libraries allow you to specify a remote instance of Chrome to interact with
 
 You can find a much larger list of supported libraries [on our documentation site](https://docs.browserless.io/libraries/puppeteer).
 
-## Motivations
-
-Running Chrome on lambda or on your own is a fantastic idea but in practice is quite challenging in production. You're met with pretty tough cloud limits, possibly building Chrome yourself, and then dealing with odd invocation issues should everything else go ok. A lot of issues in various repositories are due to just challenges of getting Chrome running smoothly in AWS (see [here](https://github.com/GoogleChrome/puppeteer/issues?q=is%3Aissue+is%3Aopen+sort%3Acomments-desc)). You can see for yourself by going to nearly any library and sorting issues by most commented.
-
-Getting Chrome running well in docker is also a challenge as there's quite a few packages you need in order to get Chrome running. Once that's done then there's still missing fonts, getting libraries to work with it, and having limitations on service reliability. This is also ignoring CVEs, access-controls, and scaling strategies.
-
-All of these issues prompted us to build a first-class image and workflow for interacting with Chrome in a more streamlined way. With Browserless you never have to worry about fonts, extra packages, library support, security, or anything else. It just works reliably like any other modern web service. On top of that it comes with a prescribed approach on how you interact with Chrome, which is through socket connections (similar to a database or any other external appliance). What this means is that you get the ability to drive Chrome remotely without having to do updates/releases to the thing that runs Chrome since it's divorced from your application.
-
 ## More from Browserless
 
 - [`browserless-mcp`](https://github.com/browserless/browserless-mcp): official MCP server for Claude, Cursor, VS Code and other MCP clients.
 - [`browserless-cli`](https://github.com/browserless/browserless-cli): manage profiles, sessions and the browser agent from your terminal.
+- [Server SDK](https://github.com/browserless/browserless/blob/main/bin/scaffold/README.md): extend Browserless with your own routes and build custom Docker images (`npx @browserless.io/browserless create`).
 - [`helm-charts`](https://github.com/browserless/helm-charts): deploy Browserless on Kubernetes.
 - [`bap-py`](https://github.com/browserless/bap-py): Python client for the Browser Automation Protocol (BAP).
 - Plugins and integrations: [Claude Code](https://github.com/browserless/claude-plugin), [Cursor](https://github.com/browserless/cursor-mcp-plugin), [Gemini CLI](https://github.com/browserless/gemini-extension), [n8n](https://github.com/browserless/n8n-nodes-browserless-api), [Dify](https://github.com/browserless/dify-plugin).
