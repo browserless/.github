@@ -39,6 +39,13 @@
     <a href="https://github.com/browserless/browserless/tags"><img src="https://img.shields.io/github/package-json/v/browserless/browserless?style=flat-square" alt="Version" /></a>
     <a href="https://github.com/browserless/browserless"><img src="https://img.shields.io/github/stars/browserless/browserless?style=flat-square" alt="GitHub stars" /></a>
   </p>
+  <p align="center">
+    <img src="https://github.com/browserless/browserless/actions/workflows/docker-chromium.yml/badge.svg" alt="Chromium build" />
+    <img src="https://github.com/browserless/browserless/actions/workflows/docker-firefox.yml/badge.svg" alt="Firefox build" />
+    <img src="https://github.com/browserless/browserless/actions/workflows/docker-webkit.yml/badge.svg" alt="Webkit build" />
+    <img src="https://github.com/browserless/browserless/actions/workflows/docker-edge.yml/badge.svg" alt="Edge build" />
+    <img src="https://github.com/browserless/browserless/actions/workflows/docker-multi.yml/badge.svg" alt="Multibrowser build" />
+  </p>
 </div>
 
 ---
