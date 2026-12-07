@@ -47,6 +47,16 @@ Browserless runs headless Chrome, Firefox and WebKit for you. Connect with unfor
 
 **[Start free](https://www.browserless.io/)** with 1,000 units a month. No card required.
 
+## 💡 Why Browserless?
+
+**Running Chrome in the cloud or CI sucks.**
+
+Missing fonts. Random crashes. Dependency hell. Lambda limits. You know the drill.
+
+**Browserless solves this** by handling browsers as a managed service — locally or in our cloud — so you can focus on automation, not infrastructure. We've taken care of the hard parts: system packages, font libraries, security patches, scaling strategies, and CVEs.
+
+You still own your script. You still control your code. We just make sure the Browser runs smoothly, every time.
+
 ## Choose how you connect
 
 | You want to… | Use | Start here |
@@ -93,6 +103,75 @@ docker run -p 3000:3000 ghcr.io/browserless/chromium
 ```
 
 Then open `http://localhost:3000/docs`. Images are also available for Firefox, WebKit, Edge, and all browsers at once (`ghcr.io/browserless/multi`).
+
+## 🚢 Customisable Deployment Options
+
+Select the deployment model that best fits your needs:
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🔓 Open Source (Self-Hosted)
+
+Free, self-hosted solution with core browser automation capabilities.
+
+**Best for:** Testing, development, and small projects
+
+[↓ Quickstart above](#quick-start)
+
+</td>
+<td width="50%" valign="top">
+
+### 🏢 Enterprise Docker (Self-Hosted)
+
+Full Enterprise features in a self-hosted container.
+
+**Best for:** Production workloads requiring data sovereignty
+
+[→ Learn More](https://www.browserless.io/pricing?utm_source=github&utm_medium=referral&utm_campaign=org-profile&utm_content=enterprise-docker)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### ☁️ Cloud (Self-Serve)
+
+Fully managed, pay-as-you-go service with automatic scaling.
+
+**Best for:** Quick starts and rapid prototyping
+
+[→ Start Free](https://browserless.io/?utm_source=github&utm_medium=referral&utm_campaign=org-profile&utm_content=cloud-self-serve)
+
+</td>
+<td width="50%" valign="top">
+
+### 🔒 Private Deployment
+
+Custom Enterprise infrastructure across major cloud providers.
+
+**Best for:** Large-scale enterprise deployments
+
+[→ Contact Sales](https://www.browserless.io/contact?utm_source=github&utm_medium=referral&utm_campaign=org-profile&utm_content=private-deployment)
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+### 🚀 One-Click Deploy
+
+Deploy the open source image to your own server with a hosting provider template.
+
+[![Deploy on Hostinger](https://assets.hostinger.com/vps/deploy.svg)](https://www.hostg.xyz/aff_c?offer_id=815&aff_id=249489&url_id=7167)
+[![Deploy on Dokploy](https://raw.githubusercontent.com/browserless/browserless/main/assets/deploy-dokploy.svg)](https://dokploy.com/templates/browserless)
+
+</td>
+</tr>
+</table>
+
+> **Want to dive deeper?** Check out this [detailed guide](https://github.com/browserless/browserless/blob/main/LEARN_MORE.md) for advanced stuff including Docker configuration, hosting providers, SDK extensions, and more.
 
 ## What the cloud adds
 
