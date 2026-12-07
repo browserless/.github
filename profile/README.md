@@ -283,9 +283,18 @@ npm install -g @browserless.io/cli
 
 ## Usage with other libraries
 
-Most libraries allow you to specify a remote instance of Chrome to interact with. They are either looking for a websocket endpoint, a host and port, or some address. Browserless supports these by default, however if you're having issues please make an issue in this project and we'll try and work with the library authors to get them integrated with browserless. Please note that in V2 we no longer support selenium or webdriver integrations.
+Most libraries can connect to a remote browser. Browserless speaks the Chrome DevTools Protocol (CDP), so Puppeteer, `playwright.connectOverCDP()` and other CDP libraries use the CDP path, while Playwright's native `connect()` uses the `/playwright` path. See [Connection URL Patterns](https://docs.browserless.io/baas/connection-url-patterns) for the right URL for each.
 
-You can find a much larger list of supported libraries [on our documentation site](https://docs.browserless.io/libraries/puppeteer).
+Guides for other languages and libraries:
+
+- **Python:** [Playwright](https://docs.browserless.io/baas/libraries/playwright-python), [Scrapy](https://docs.browserless.io/baas/libraries/scrapy), [Beautiful Soup](https://docs.browserless.io/baas/libraries/beautifulsoup)
+- **Go:** [chromedp](https://docs.browserless.io/baas/libraries/chromedp), [playwright-go](https://docs.browserless.io/baas/libraries/playwright-go)
+- **Node.js:** [Crawlee](https://docs.browserless.io/baas/libraries/crawlee)
+- **PHP:** [PHP](https://docs.browserless.io/baas/libraries/php)
+
+Selenium and WebDriver aren't supported in V2, because they use the WebDriver protocol rather than CDP. If you're moving off Selenium, see [migrating Selenium to Playwright](https://www.browserless.io/blog/migrating-selenium-to-playwright).
+
+Having trouble with a library? [Open an issue](https://github.com/browserless/browserless/issues) and we'll work with the library authors to get it working with Browserless.
 
 ## More from Browserless
 
