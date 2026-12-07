@@ -87,7 +87,7 @@ You still own your script. You still control your code. We just make sure the Br
 ## External links
 
 1. [Full documentation site](https://docs.browserless.io/)
-2. [Live Debugger (using browserless.io)](https://browserless.io/account/debugger/)
+2. Playgrounds (using browserless.io): the [Live Debugger](https://www.browserless.io/feature/live-debugger) for Puppeteer and Playwright, the [BrowserQL IDE](https://www.browserless.io/feature/browserql-browser-automation-tool) ([docs](https://docs.browserless.io/browserql/using-the-ide/ide-features)), and the [REST API Playground](https://docs.browserless.io/rest-apis/api-playground)
 3. [Docker](https://github.com/browserless/browserless/pkgs/container/chromium)
 
 ## Features
