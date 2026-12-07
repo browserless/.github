@@ -6,7 +6,7 @@
       <picture>
         <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/browserless/browserless/refs/heads/main/assets/logo-white.svg" width="600">
         <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/browserless/browserless/refs/heads/main/assets/logo.svg" width="600">
-        <img src="./assets/logo.svg" alt="Browserless logo" width="600">
+        <img src="https://raw.githubusercontent.com/browserless/browserless/refs/heads/main/assets/logo.svg" alt="Browserless logo" width="600">
       </picture>
     </center>
   </a>
@@ -109,7 +109,7 @@ Our [cloud accounts](https://www.browserless.io/pricing/) include all the genera
 - [BrowserQL](https://www.browserless.io/feature/browserql-browser-automation-tool) — stealth scraping & captcha solving ([docs](https://docs.browserless.io/browserql/getting-started))
 - [Browser agent](https://www.browserless.io/feature/browser-agent) — hand off a task in plain language and get structured results back ([docs](https://docs.browserless.io/mcp/browser-agent))
 - [Authenticated profiles](https://www.browserless.io/feature/browser-authentication) — sign in once and reuse the session across runs ([docs](https://docs.browserless.io/baas/features/authenticated-profiles))
-- [Hybrid automations](https://www.browserless.io/feature/hybrid-automations) — interactive login streaming ([docs](https://docs.browserless.io/baas/interactive-browser-sessions/hybrid-automation))
+- [Hybrid automations](https://www.browserless.io/feature/hybrid-automations) — interactive login streaming ([docs](https://docs.browserless.io/baas/monitor-sessions/hybrid-automation))
 - [Persistent Sessions](https://www.browserless.io/feature/persisting-sessions) ([docs](https://docs.browserless.io/baas/session-management/persisting-state)) & [Session Replay](https://www.browserless.io/feature/session-replay) ([docs](https://docs.browserless.io/baas/monitor-sessions/session-replay))
 - [Chrome Extensions](https://www.browserless.io/feature/browser-extensions) ([docs](https://docs.browserless.io/baas/features/browser-extensions)) & [Advanced Stealth Routes](https://www.browserless.io/feature/bypass-bot-detection) ([docs](https://docs.browserless.io/baas/bot-detection/stealth))
 - [REST APIs](https://www.browserless.io/feature/rest-apis) — scrape, crawl, map, search, PDFs, Lighthouse ([docs](https://docs.browserless.io/rest-apis/intro))
@@ -194,7 +194,7 @@ You still execute the script itself which gives you total control over what libr
 ### Docker
 
 > [!TIP]
-> See more options on our [full documentation site](https://docs.browserless.io/baas/docker/quickstart).
+> See more options on our [full documentation site](https://docs.browserless.io/enterprise/docker/config).
 
 1. `docker run -p 3000:3000 ghcr.io/browserless/chromium`
 2. Visit `http://localhost:3000/docs` to see the documentation site.
