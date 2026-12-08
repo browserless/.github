@@ -132,14 +132,16 @@ You still own your script. You still control your code. We just make sure the Br
 - Parallelism and request-queueing are built-in + configurable.
 - Fonts and emojis working out-of-the-box.
 - Debug Viewer for actively viewing/debugging running sessions.
-- An interactive puppeteer debugger, so you can see what the headless browser is doing and use its DevTools.
 - Works with unforked Puppeteer and Playwright.
+- Supports Chromium, Chrome, Firefox, WebKit and Edge.
+- Built-in REST APIs: `/content`, `/pdf`, `/screenshot`, `/scrape`, `/function`, `/download` and `/performance`.
+- ARM64 support, including Apple Silicon (Edge is amd64 only).
 - Configurable session timers and health-checks to keep things running smoothly.
 - Error tolerant: if Chrome dies it won't.
 
-### Cloud-only
+### Cloud and Enterprise
 
-Our [cloud accounts](https://www.browserless.io/pricing/) include all the general features plus extras, such as:
+Our [cloud and Enterprise plans](https://www.browserless.io/pricing/) include all the general features plus extras, such as:
 
 - [BrowserQL](https://www.browserless.io/feature/browserql-browser-automation-tool) — stealth scraping & captcha solving ([docs](https://docs.browserless.io/browserql/getting-started))
 - [Browser agent](https://www.browserless.io/feature/browser-agent) — hand off a task in plain language and get structured results back ([docs](https://docs.browserless.io/mcp/browser-agent))
@@ -147,9 +149,9 @@ Our [cloud accounts](https://www.browserless.io/pricing/) include all the genera
 - [Hybrid automations](https://www.browserless.io/feature/hybrid-automations) — interactive login streaming ([docs](https://docs.browserless.io/baas/monitor-sessions/hybrid-automation))
 - [Persistent Sessions](https://www.browserless.io/feature/persisting-sessions) ([docs](https://docs.browserless.io/baas/session-management/persisting-state)) & [Session Replay](https://www.browserless.io/feature/session-replay) ([docs](https://docs.browserless.io/baas/monitor-sessions/session-replay))
 - [Chrome Extensions](https://www.browserless.io/feature/browser-extensions) ([docs](https://docs.browserless.io/baas/features/browser-extensions)) & [Advanced Stealth Routes](https://www.browserless.io/feature/bypass-bot-detection) ([docs](https://docs.browserless.io/baas/bot-detection/stealth))
-- [REST APIs](https://www.browserless.io/feature/rest-apis) — scrape, crawl, map, search, PDFs, Lighthouse ([docs](https://docs.browserless.io/rest-apis/intro))
+- [REST APIs](https://www.browserless.io/feature/rest-apis) — [`/smart-scrape`](https://docs.browserless.io/rest-apis/smart-scrape), [`/crawl`](https://docs.browserless.io/rest-apis/crawl), [`/map`](https://docs.browserless.io/rest-apis/map) and [`/search`](https://docs.browserless.io/rest-apis/search) ([docs](https://docs.browserless.io/rest-apis/intro))
 - Inbuilt residential proxy ([docs](https://docs.browserless.io/baas/bot-detection/proxies))
-- [MCP Server](https://www.browserless.io/feature/mcp-browser-automation) ([docs](https://docs.browserless.io/mcp/browserless-mcp-server/setup)) & Webhook Integrations
+- [MCP Server](https://www.browserless.io/feature/mcp-browser-automation) ([docs](https://docs.browserless.io/mcp/browserless-mcp-server/setup)) & Webhook Integrations ([docs](https://docs.browserless.io/enterprise/docker/webhooks))
 
 ## 🚢 Customisable Deployment Options
 
