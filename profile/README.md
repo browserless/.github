@@ -355,7 +355,7 @@ Having trouble with a library? [Open an issue](https://github.com/browserless/br
 - [YouTube](https://www.youtube.com/@browserless): tutorials and walkthroughs.
 - [Blog](https://www.browserless.io/blog) and [changelog](https://www.browserless.io/changelog).
 - [Status page](https://status.browserless.io/) for the cloud service.
-- [X (@browserless)](https://x.com/browserless).
+- [X (@browserless)](https://x.com/browserless) and [LinkedIn](https://www.linkedin.com/company/browserless).
 
 ## Licensing
 
