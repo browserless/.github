@@ -94,30 +94,30 @@ You still own your script. You still control your code. We just make sure the Br
 <table>
 <tr>
 <td width="33%" valign="top" align="center">
-  <a href="assets/live-debugger-light.png">
+  <a href="https://github.com/browserless/.github/blob/main/profile/assets/live-debugger-light.png">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/live-debugger-dark.png">
-      <img src="assets/live-debugger-light.png" alt="Live Debugger running a Puppeteer scrape script, with the live browser view and the JSON result" width="260">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/browserless/.github/main/profile/assets/live-debugger-dark.png">
+      <img src="https://raw.githubusercontent.com/browserless/.github/main/profile/assets/live-debugger-light.png" alt="Live Debugger running a Puppeteer scrape script, with the live browser view and the JSON result" width="260">
     </picture>
   </a>
   <br><b><a href="https://www.browserless.io/feature/live-debugger">Live Debugger</a></b>
   <br>Write and run Puppeteer or Playwright scripts while you watch the browser and inspect it with DevTools.
 </td>
 <td width="33%" valign="top" align="center">
-  <a href="assets/browserql-ide-light.png">
+  <a href="https://github.com/browserless/.github/blob/main/profile/assets/browserql-ide-light.png">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/browserql-ide-dark.png">
-      <img src="assets/browserql-ide-light.png" alt="BrowserQL IDE showing a query, the session viewer and the JSON results" width="260">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/browserless/.github/main/profile/assets/browserql-ide-dark.png">
+      <img src="https://raw.githubusercontent.com/browserless/.github/main/profile/assets/browserql-ide-light.png" alt="BrowserQL IDE showing a query, the session viewer and the JSON results" width="260">
     </picture>
   </a>
   <br><b><a href="https://www.browserless.io/feature/browserql-browser-automation-tool">BrowserQL IDE</a></b>
   <br>Write BrowserQL queries, run them, and watch the session alongside the results.
 </td>
 <td width="33%" valign="top" align="center">
-  <a href="assets/rest-api-playground-light.png">
+  <a href="https://github.com/browserless/.github/blob/main/profile/assets/rest-api-playground-light.png">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/rest-api-playground-dark.png">
-      <img src="assets/rest-api-playground-light.png" alt="REST API Playground showing a smart-scrape request, its cURL command and the HTML response" width="260">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/browserless/.github/main/profile/assets/rest-api-playground-dark.png">
+      <img src="https://raw.githubusercontent.com/browserless/.github/main/profile/assets/rest-api-playground-light.png" alt="REST API Playground showing a smart-scrape request, its cURL command and the HTML response" width="260">
     </picture>
   </a>
   <br><b><a href="https://docs.browserless.io/rest-apis/api-playground">REST API Playground</a></b>
