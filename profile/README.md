@@ -1,7 +1,7 @@
 <!-- markdownlint-disable commands-show-output first-line-h1 no-emphasis-as-heading no-inline-html -->
 
 <div align="center">
-  <a href="https://browserless.io" align="center">
+  <a href="https://browserless.io?utm_source=github&utm_medium=referral&utm_campaign=org-profile&utm_content=top-banner" align="center">
     <center align="center">
       <picture>
         <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/browserless/browserless/refs/heads/main/assets/logo-white.svg" width="600">
@@ -37,26 +37,18 @@
     </a>
   </center>
   <br>
-  <center>
-    <img src="https://github.com/browserless/browserless/actions/workflows/docker-chromium.yml/badge.svg" alt="Chromium build" />
-    <img src="https://github.com/browserless/browserless/actions/workflows/docker-firefox.yml/badge.svg" alt="Firefox build" />
-    <img src="https://github.com/browserless/browserless/actions/workflows/docker-webkit.yml/badge.svg" alt="Webkit build" />
-    <img src="https://github.com/browserless/browserless/actions/workflows/docker-edge.yml/badge.svg" alt="Edge build" />
-    <img src="https://github.com/browserless/browserless/actions/workflows/docker-multi.yml/badge.svg" alt="Multibrowser build" />
-  </center>
-  <br>
   <hr>
   <br>
 </div>
 
 > [!NOTE]
-> Looking to bypass bot detectors and solve captchas? [Use the stealth route with CAPTCHA solving and residential proxies](https://docs.browserless.io/bap/bot-detection/stealth).
+> Looking to bypass bot detectors and solve captchas? [Use the stealth route with CAPTCHA solving and residential proxies](https://docs.browserless.io/bap/bot-detection/stealth?utm_source=github&utm_medium=referral&utm_campaign=org-profile&utm_content=intro).
 
 Browserless allows remote clients to connect and execute headless work, all inside of docker. It supports the standard, unforked Puppeteer and Playwright libraries, as well offering REST-based APIs for common actions like data collection, PDF generation and more.
 
 We take care of common issues such as missing system-fonts, missing external libraries, and performance improvements, along with edge-cases like downloading files and managing sessions. For details, check out the documentation site built into the project which includes Open API docs.
 
-If you've been struggling to deploy headless browsers without running into issues or bloated resource requirements, then Browserless was built for you. Run the browsers in [our cloud](https://browserless.io/) or your own.
+If you've been struggling to deploy headless browsers without running into issues or bloated resource requirements, then Browserless was built for you. Run the browsers in [our cloud](https://browserless.io/?utm_source=github&utm_medium=referral&utm_campaign=org-profile&utm_content=intro) or your own.
 
 ## 💡 Why Browserless?
 
@@ -88,8 +80,8 @@ You still own your script. You still control your code. We just make sure the Br
 
 ## External links
 
-1. [Full documentation site](https://docs.browserless.io/)
-2. Playgrounds (using browserless.io): the [Live Debugger](https://www.browserless.io/feature/live-debugger) for Puppeteer and Playwright, the [BrowserQL IDE](https://www.browserless.io/feature/browserql-browser-automation-tool) ([docs](https://docs.browserless.io/browserql/using-the-ide/ide-features)), and the [REST API Playground](https://docs.browserless.io/rest-apis/api-playground)
+1. [Full documentation site](https://docs.browserless.io/?utm_source=github&utm_medium=referral&utm_campaign=org-profile&utm_content=external-links)
+2. Playgrounds (using browserless.io): the [Live Debugger](https://www.browserless.io/feature/live-debugger?utm_source=github&utm_medium=referral&utm_campaign=org-profile&utm_content=external-links) for Puppeteer and Playwright, the [BrowserQL IDE](https://www.browserless.io/feature/browserql-browser-automation-tool?utm_source=github&utm_medium=referral&utm_campaign=org-profile&utm_content=external-links) ([docs](https://docs.browserless.io/browserql/using-the-ide/ide-features?utm_source=github&utm_medium=referral&utm_campaign=org-profile&utm_content=external-links)), and the [REST API Playground](https://docs.browserless.io/rest-apis/api-playground?utm_source=github&utm_medium=referral&utm_campaign=org-profile&utm_content=external-links)
 3. [Docker](https://github.com/browserless/browserless/pkgs/container/chromium)
 
 <table>
@@ -101,7 +93,7 @@ You still own your script. You still control your code. We just make sure the Br
       <img src="https://raw.githubusercontent.com/browserless/.github/main/profile/assets/live-debugger-light.png" alt="Live Debugger running a Puppeteer scrape script, with the live browser view and the JSON result" width="260">
     </picture>
   </a>
-  <br><b><a href="https://www.browserless.io/feature/live-debugger">Live Debugger</a></b>
+  <br><b><a href="https://www.browserless.io/feature/live-debugger?utm_source=github&utm_medium=referral&utm_campaign=org-profile&utm_content=external-links">Live Debugger</a></b>
   <br>Write and run Puppeteer or Playwright scripts while you watch the browser and inspect it with DevTools.
 </td>
 <td width="33%" valign="top" align="center">
@@ -111,7 +103,7 @@ You still own your script. You still control your code. We just make sure the Br
       <img src="https://raw.githubusercontent.com/browserless/.github/main/profile/assets/browserql-ide-light.png" alt="BrowserQL IDE showing a query, the session viewer and the JSON results" width="260">
     </picture>
   </a>
-  <br><b><a href="https://www.browserless.io/feature/browserql-browser-automation-tool">BrowserQL IDE</a></b>
+  <br><b><a href="https://www.browserless.io/feature/browserql-browser-automation-tool?utm_source=github&utm_medium=referral&utm_campaign=org-profile&utm_content=external-links">BrowserQL IDE</a></b>
   <br>Write BrowserQL queries, run them, and watch the session alongside the results.
 </td>
 <td width="33%" valign="top" align="center">
@@ -121,7 +113,7 @@ You still own your script. You still control your code. We just make sure the Br
       <img src="https://raw.githubusercontent.com/browserless/.github/main/profile/assets/rest-api-playground-light.png" alt="REST API Playground showing a smart-scrape request, its cURL command and the HTML response" width="260">
     </picture>
   </a>
-  <br><b><a href="https://docs.browserless.io/rest-apis/api-playground">REST API Playground</a></b>
+  <br><b><a href="https://docs.browserless.io/rest-apis/api-playground?utm_source=github&utm_medium=referral&utm_campaign=org-profile&utm_content=external-links">REST API Playground</a></b>
   <br>Build a REST API request, run it, and copy it as a cURL command.
 </td>
 </tr>
@@ -143,17 +135,17 @@ You still own your script. You still control your code. We just make sure the Br
 
 ### Cloud and Enterprise
 
-Our [cloud and Enterprise plans](https://www.browserless.io/pricing/) include all the general features plus extras, such as:
+Our [cloud and Enterprise plans](https://www.browserless.io/pricing/?utm_source=github&utm_medium=referral&utm_campaign=org-profile&utm_content=features) include all the general features plus extras, such as:
 
-- [BrowserQL](https://www.browserless.io/feature/browserql-browser-automation-tool) — stealth scraping & captcha solving ([docs](https://docs.browserless.io/browserql/getting-started))
-- [Browser agent](https://www.browserless.io/feature/browser-agent) — hand off a task in plain language and get structured results back ([docs](https://docs.browserless.io/mcp/browser-agent))
-- [Authenticated profiles](https://www.browserless.io/feature/browser-authentication) — sign in once and reuse the session across runs ([docs](https://docs.browserless.io/baas/features/authenticated-profiles))
-- [Hybrid automations](https://www.browserless.io/feature/hybrid-automations) — interactive login streaming ([docs](https://docs.browserless.io/baas/monitor-sessions/hybrid-automation))
-- [Persistent Sessions](https://www.browserless.io/feature/persisting-sessions) ([docs](https://docs.browserless.io/baas/session-management/persisting-state)) & [Session Replay](https://www.browserless.io/feature/session-replay) ([docs](https://docs.browserless.io/baas/monitor-sessions/session-replay))
-- [Chrome Extensions](https://www.browserless.io/feature/browser-extensions) ([docs](https://docs.browserless.io/baas/features/browser-extensions)) & [Advanced Stealth Routes](https://www.browserless.io/feature/bypass-bot-detection) ([docs](https://docs.browserless.io/baas/bot-detection/stealth))
-- [REST APIs](https://www.browserless.io/feature/rest-apis) — [`/smart-scrape`](https://docs.browserless.io/rest-apis/smart-scrape), [`/unblock`](https://docs.browserless.io/rest-apis/unblock), [`/batch-scrape`](https://docs.browserless.io/rest-apis/batch-scrape), [`/crawl`](https://docs.browserless.io/rest-apis/crawl), [`/map`](https://docs.browserless.io/rest-apis/map) and [`/search`](https://docs.browserless.io/rest-apis/search) ([docs](https://docs.browserless.io/rest-apis/intro))
-- Inbuilt residential proxy ([docs](https://docs.browserless.io/baas/bot-detection/proxies))
-- [MCP Server](https://www.browserless.io/feature/mcp-browser-automation) ([docs](https://docs.browserless.io/mcp/browserless-mcp-server/setup)) & Webhook Integrations ([docs](https://docs.browserless.io/enterprise/docker/webhooks))
+- [BrowserQL](https://www.browserless.io/feature/browserql-browser-automation-tool?utm_source=github&utm_medium=referral&utm_campaign=org-profile&utm_content=features) — stealth scraping & captcha solving ([docs](https://docs.browserless.io/browserql/getting-started?utm_source=github&utm_medium=referral&utm_campaign=org-profile&utm_content=features))
+- [Browser agent](https://www.browserless.io/feature/browser-agent?utm_source=github&utm_medium=referral&utm_campaign=org-profile&utm_content=features) — hand off a task in plain language and get structured results back ([docs](https://docs.browserless.io/mcp/browser-agent?utm_source=github&utm_medium=referral&utm_campaign=org-profile&utm_content=features))
+- [Authenticated profiles](https://www.browserless.io/feature/browser-authentication?utm_source=github&utm_medium=referral&utm_campaign=org-profile&utm_content=features) — sign in once and reuse the session across runs ([docs](https://docs.browserless.io/baas/features/authenticated-profiles?utm_source=github&utm_medium=referral&utm_campaign=org-profile&utm_content=features))
+- [Hybrid automations](https://www.browserless.io/feature/hybrid-automations?utm_source=github&utm_medium=referral&utm_campaign=org-profile&utm_content=features) — interactive login streaming ([docs](https://docs.browserless.io/baas/monitor-sessions/hybrid-automation?utm_source=github&utm_medium=referral&utm_campaign=org-profile&utm_content=features))
+- [Persistent Sessions](https://www.browserless.io/feature/persisting-sessions?utm_source=github&utm_medium=referral&utm_campaign=org-profile&utm_content=features) ([docs](https://docs.browserless.io/baas/session-management/persisting-state?utm_source=github&utm_medium=referral&utm_campaign=org-profile&utm_content=features)) & [Session Replay](https://www.browserless.io/feature/session-replay?utm_source=github&utm_medium=referral&utm_campaign=org-profile&utm_content=features) ([docs](https://docs.browserless.io/baas/monitor-sessions/session-replay?utm_source=github&utm_medium=referral&utm_campaign=org-profile&utm_content=features))
+- [Chrome Extensions](https://www.browserless.io/feature/browser-extensions?utm_source=github&utm_medium=referral&utm_campaign=org-profile&utm_content=features) ([docs](https://docs.browserless.io/baas/features/browser-extensions?utm_source=github&utm_medium=referral&utm_campaign=org-profile&utm_content=features)) & [Advanced Stealth Routes](https://www.browserless.io/feature/bypass-bot-detection?utm_source=github&utm_medium=referral&utm_campaign=org-profile&utm_content=features) ([docs](https://docs.browserless.io/baas/bot-detection/stealth?utm_source=github&utm_medium=referral&utm_campaign=org-profile&utm_content=features))
+- [REST APIs](https://www.browserless.io/feature/rest-apis?utm_source=github&utm_medium=referral&utm_campaign=org-profile&utm_content=features) — [`/smart-scrape`](https://docs.browserless.io/rest-apis/smart-scrape?utm_source=github&utm_medium=referral&utm_campaign=org-profile&utm_content=features), [`/unblock`](https://docs.browserless.io/rest-apis/unblock?utm_source=github&utm_medium=referral&utm_campaign=org-profile&utm_content=features), [`/batch-scrape`](https://docs.browserless.io/rest-apis/batch-scrape?utm_source=github&utm_medium=referral&utm_campaign=org-profile&utm_content=features), [`/crawl`](https://docs.browserless.io/rest-apis/crawl?utm_source=github&utm_medium=referral&utm_campaign=org-profile&utm_content=features), [`/map`](https://docs.browserless.io/rest-apis/map?utm_source=github&utm_medium=referral&utm_campaign=org-profile&utm_content=features) and [`/search`](https://docs.browserless.io/rest-apis/search?utm_source=github&utm_medium=referral&utm_campaign=org-profile&utm_content=features) ([docs](https://docs.browserless.io/rest-apis/intro?utm_source=github&utm_medium=referral&utm_campaign=org-profile&utm_content=features))
+- Inbuilt residential proxy ([docs](https://docs.browserless.io/baas/bot-detection/proxies?utm_source=github&utm_medium=referral&utm_campaign=org-profile&utm_content=features))
+- [MCP Server](https://www.browserless.io/feature/mcp-browser-automation?utm_source=github&utm_medium=referral&utm_campaign=org-profile&utm_content=features) ([docs](https://docs.browserless.io/mcp/browserless-mcp-server/setup?utm_source=github&utm_medium=referral&utm_campaign=org-profile&utm_content=features)) & Webhook Integrations ([docs](https://docs.browserless.io/enterprise/docker/webhooks?utm_source=github&utm_medium=referral&utm_campaign=org-profile&utm_content=features))
 
 ## 🚢 Customisable Deployment Options
 
@@ -233,7 +225,7 @@ You still execute the script itself which gives you total control over what libr
 ### Docker
 
 > [!TIP]
-> See more options on our [full documentation site](https://docs.browserless.io/enterprise/docker/config).
+> See more options on our [full documentation site](https://docs.browserless.io/enterprise/docker/config?utm_source=github&utm_medium=referral&utm_campaign=org-profile&utm_content=quickstart).
 
 1. `docker run -p 3000:3000 ghcr.io/browserless/chromium`
 2. Visit `http://localhost:3000/docs` to see the documentation site.
@@ -299,9 +291,9 @@ Give Claude, Cursor, VS Code or any other MCP client a browser by pointing it at
 }
 ```
 
-See the [MCP setup guide](https://docs.browserless.io/mcp/browserless-mcp-server/setup) for per-client instructions.
+See the [MCP setup guide](https://docs.browserless.io/mcp/browserless-mcp-server/setup?utm_source=github&utm_medium=referral&utm_campaign=org-profile&utm_content=quickstart) for per-client instructions.
 
-Building your own agent? There are [integration guides](https://docs.browserless.io/ai-integrations/start) for LangChain, LangGraph, LlamaIndex, Mastra, the Vercel AI SDK, Google ADK, the Claude Agent SDK, Browser Use, Stagehand, computer use (Anthropic, OpenAI and Gemini), Zapier and Make.
+Building your own agent? There are [integration guides](https://docs.browserless.io/ai-integrations/start?utm_source=github&utm_medium=referral&utm_campaign=org-profile&utm_content=quickstart) for LangChain, LangGraph, LlamaIndex, Mastra, the Vercel AI SDK, Google ADK, the Claude Agent SDK, Browser Use, Stagehand, computer use (Anthropic, OpenAI and Gemini), Zapier and Make.
 
 ### BAP SDK (TypeScript and Python)
 
@@ -312,7 +304,7 @@ npm install @browserless.io/bap-ts   # TypeScript
 pip install browserless-bap          # Python
 ```
 
-The Python client is open source at [`bap-py`](https://github.com/browserless/bap-py). See the [BAP quickstart](https://docs.browserless.io/bap/getting-started) to run your first session.
+The Python client is open source at [`bap-py`](https://github.com/browserless/bap-py). See the [BAP quickstart](https://docs.browserless.io/bap/getting-started?utm_source=github&utm_medium=referral&utm_campaign=org-profile&utm_content=quickstart) to run your first session.
 
 ### CLI
 
@@ -324,16 +316,16 @@ npm install -g @browserless.io/cli
 
 ## Usage with other libraries
 
-Most libraries can connect to a remote browser. Browserless speaks the Chrome DevTools Protocol (CDP), so Puppeteer, `playwright.connectOverCDP()` and other CDP libraries use the CDP path, while Playwright's native `connect()` uses the `/playwright` path. See [Connection URL Patterns](https://docs.browserless.io/baas/connection-url-patterns) for the right URL for each.
+Most libraries can connect to a remote browser. Browserless speaks the Chrome DevTools Protocol (CDP), so Puppeteer, `playwright.connectOverCDP()` and other CDP libraries use the CDP path, while Playwright's native `connect()` uses the `/playwright` path. See [Connection URL Patterns](https://docs.browserless.io/baas/connection-url-patterns?utm_source=github&utm_medium=referral&utm_campaign=org-profile&utm_content=other-libraries) for the right URL for each.
 
 Guides for other languages and libraries:
 
-- **Python:** [Playwright](https://docs.browserless.io/baas/libraries/playwright-python), [Scrapy](https://docs.browserless.io/baas/libraries/scrapy), [Beautiful Soup](https://docs.browserless.io/baas/libraries/beautifulsoup)
-- **Go:** [chromedp](https://docs.browserless.io/baas/libraries/chromedp), [playwright-go](https://docs.browserless.io/baas/libraries/playwright-go)
-- **Node.js:** [Crawlee](https://docs.browserless.io/baas/libraries/crawlee)
-- **PHP:** [PHP](https://docs.browserless.io/baas/libraries/php)
+- **Python:** [Playwright](https://docs.browserless.io/baas/libraries/playwright-python?utm_source=github&utm_medium=referral&utm_campaign=org-profile&utm_content=other-libraries), [Scrapy](https://docs.browserless.io/baas/libraries/scrapy?utm_source=github&utm_medium=referral&utm_campaign=org-profile&utm_content=other-libraries), [Beautiful Soup](https://docs.browserless.io/baas/libraries/beautifulsoup?utm_source=github&utm_medium=referral&utm_campaign=org-profile&utm_content=other-libraries)
+- **Go:** [chromedp](https://docs.browserless.io/baas/libraries/chromedp?utm_source=github&utm_medium=referral&utm_campaign=org-profile&utm_content=other-libraries), [playwright-go](https://docs.browserless.io/baas/libraries/playwright-go?utm_source=github&utm_medium=referral&utm_campaign=org-profile&utm_content=other-libraries)
+- **Node.js:** [Crawlee](https://docs.browserless.io/baas/libraries/crawlee?utm_source=github&utm_medium=referral&utm_campaign=org-profile&utm_content=other-libraries)
+- **PHP:** [PHP](https://docs.browserless.io/baas/libraries/php?utm_source=github&utm_medium=referral&utm_campaign=org-profile&utm_content=other-libraries)
 
-Selenium and WebDriver aren't supported in V2, because they use the WebDriver protocol rather than CDP. If you're moving off Selenium, see [migrating Selenium to Playwright](https://www.browserless.io/blog/migrating-selenium-to-playwright).
+Selenium and WebDriver aren't supported in V2, because they use the WebDriver protocol rather than CDP. If you're moving off Selenium, see [migrating Selenium to Playwright](https://www.browserless.io/blog/migrating-selenium-to-playwright?utm_source=github&utm_medium=referral&utm_campaign=org-profile&utm_content=other-libraries).
 
 Having trouble with a library? [Open an issue](https://github.com/browserless/browserless/issues) and we'll work with the library authors to get it working with Browserless.
 
@@ -354,7 +346,7 @@ Having trouble with a library? [Open an issue](https://github.com/browserless/br
 ## Community and updates
 
 - [YouTube](https://www.youtube.com/@browserless): tutorials and walkthroughs.
-- [Blog](https://www.browserless.io/blog) and [changelog](https://www.browserless.io/changelog).
+- [Blog](https://www.browserless.io/blog?utm_source=github&utm_medium=referral&utm_campaign=org-profile&utm_content=footer) and [changelog](https://www.browserless.io/changelog?utm_source=github&utm_medium=referral&utm_campaign=org-profile&utm_content=footer).
 - [Status page](https://status.browserless.io/) for the cloud service.
 - [X (@browserless)](https://x.com/browserless) and [LinkedIn](https://www.linkedin.com/company/browserless).
 
@@ -362,7 +354,7 @@ Having trouble with a library? [Open an issue](https://github.com/browserless/br
 
 SPDX-License-Identifier: SSPL-1.0 OR Browserless Commercial License.
 
-If you want to use Browserless to build commercial sites, applications, or in a continuous-integration system that's closed-source then you'll need to purchase a commercial license. This allows you to keep your software proprietary whilst still using browserless. [You can purchase a commercial license here](https://www.browserless.io/contact). A commercial license grants you:
+If you want to use Browserless to build commercial sites, applications, or in a continuous-integration system that's closed-source then you'll need to purchase a commercial license. This allows you to keep your software proprietary whilst still using browserless. [You can purchase a commercial license here](https://www.browserless.io/contact?utm_source=github&utm_medium=referral&utm_campaign=org-profile&utm_content=footer). A commercial license grants you:
 
 - Priority support on issues and features.
 - On-premise running as well as running on public cloud providers for commercial/CI purposes for proprietary systems.
