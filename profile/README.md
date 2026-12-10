@@ -11,7 +11,8 @@
     </center>
   </a>
   <br>
-  <h3 align="center"><center>Headless browsers for Puppeteer, Playwright and AI agents</center></h3>
+  <h3 align="center"><center>You bring the agent or the script. We run the browsers.</center></h3>
+  <p align="center">Real browsers for AI agents and automation, in our cloud or yours.</p>
   <br>
   <center>
     <p align="center">
@@ -55,7 +56,7 @@ Browserless allows remote clients to connect and execute headless work, all insi
 
 We take care of common issues such as missing system-fonts, missing external libraries, and performance improvements, along with edge-cases like downloading files and managing sessions. For details, check out the documentation site built into the project which includes Open API docs.
 
-If you've been struggling to deploy headless browsers without running into issues or bloated resource requirements, then Browserless was built for you. Run the browsers in [our cloud](https://browserless.io/) or your own, [free for non-commercial uses](https://github.com/browserless/browserless#licensing).
+If you've been struggling to deploy headless browsers without running into issues or bloated resource requirements, then Browserless was built for you. Run the browsers in [our cloud](https://browserless.io/) or your own.
 
 ## 💡 Why Browserless?
 
