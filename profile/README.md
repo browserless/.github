@@ -44,7 +44,7 @@
 > [!NOTE]
 > Looking to bypass bot detectors and solve captchas? [Use the stealth route with CAPTCHA solving and residential proxies](https://docs.browserless.io/bap/bot-detection/stealth?utm_source=github&utm_medium=referral&utm_campaign=org-profile&utm_content=intro).
 
-Browserless allows remote clients to connect and execute headless work, all inside of docker. It supports the standard, unforked Puppeteer and Playwright libraries, as well offering REST-based APIs for common actions like data collection, PDF generation and more.
+Connect with Puppeteer, Playwright, REST or MCP, with stealth, CAPTCHA solving and proxies built in. Browserless supports the standard, unforked Puppeteer and Playwright libraries, as well as REST-based APIs for common actions like data collection, PDF generation and more.
 
 We take care of common issues such as missing system-fonts, missing external libraries, and performance improvements, along with edge-cases like downloading files and managing sessions. For details, check out the documentation site built into the project which includes Open API docs.
 
