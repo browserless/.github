@@ -1,0 +1,116 @@
+name: Generate and scan CycloneDX SBOM
+
+on:
+  workflow_call:
+    inputs:
+      image:
+        description: GHCR image reference pinned by digest; omit to scan the source tree.
+        type: string
+      platform:
+        description: Image platform, for example linux/arm64.
+        type: string
+      name:
+        description: Unique artifact and release asset basename, without extension.
+        type: string
+        default: source
+      release-tag:
+        description: Existing release to attach the SBOM to; omit to keep it in Actions only.
+        type: string
+
+jobs:
+  inventory:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: read
+      packages: read
+    outputs:
+      artifact: ${{ steps.upload.outputs.artifact-id }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        if: inputs.image == ''
+        with:
+          persist-credentials: false
+
+      - uses: docker/login-action@8aa5831fb8d48d8f76594c7ddde61ae58019f550 # v4.8.0
+        if: inputs.image != ''
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ github.token }}
+
+      - uses: anchore/sbom-action/download-syft@dfcb83b97731532d72be422cbc51ee64adb6fd56 # v0.24.4
+        id: syft
+        with:
+          syft-version: v1.58.0
+
+      - name: Generate CycloneDX inventory
+        env:
+          SYFT: ${{ steps.syft.outputs.cmd }}
+          IMAGE: ${{ inputs.image }}
+          PLATFORM: ${{ inputs.platform }}
+          NAME: ${{ inputs.name }}
+        run: |
+          [[ "$NAME" =~ ^[a-z0-9][a-z0-9-]*$ ]] || exit 1
+          # Don't load scanner configuration from a pull request checkout.
+          printf '{}\n' > "$RUNNER_TEMP/scanner.yaml"
+          output="$RUNNER_TEMP/$NAME.cdx.json"
+          # Syft JSON preserves distro metadata for Grype's OS package matches.
+          formats=(-o "cyclonedx-json=$output" -o "syft-json=$RUNNER_TEMP/scan.syft.json")
+          if [[ -z "$IMAGE" ]]; then
+            "$SYFT" scan dir:. --exclude './.git/**' --source-name "$GITHUB_REPOSITORY" \
+              --source-version "$GITHUB_SHA" --config "$RUNNER_TEMP/scanner.yaml" "${formats[@]}"
+          else
+            [[ "$IMAGE" =~ ^ghcr\.io/[a-z0-9._/-]+@sha256:[a-f0-9]{64}$ ]] || exit 1
+            [[ "$PLATFORM" =~ ^linux/(amd64|arm64)$ ]] || exit 1
+            "$SYFT" scan "registry:$IMAGE" --platform "$PLATFORM" "${formats[@]}"
+          fi
+          jq -e '.bomFormat == "CycloneDX"' "$output" >/dev/null
+
+      - name: Upload SBOM
+        id: upload
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: sbom-${{ inputs.name }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/${{ inputs.name }}.cdx.json
+          if-no-files-found: error
+
+      - name: Scan the SBOM with Grype
+        uses: anchore/scan-action@11983a512817154c80a9db660c1a184be7513ed6 # v7.4.3
+        with:
+          sbom: ${{ runner.temp }}/scan.syft.json
+          grype-version: v0.124.0
+          fail-build: false
+          output-format: table
+          config: ${{ runner.temp }}/scanner.yaml
+
+  attach:
+    needs: inventory
+    if: >-
+      !cancelled() && needs.inventory.outputs.artifact != '' &&
+      inputs.release-tag != '' && github.ref_type == 'tag' &&
+      inputs.release-tag == github.ref_name &&
+      (github.event_name == 'release' || github.event_name == 'push')
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    # Inherit the caller's permissions: only release callers grant contents: write.
+    steps:
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          artifact-ids: ${{ needs.inventory.outputs.artifact }}
+          path: ${{ runner.temp }}/sbom
+
+      - name: Attach the SBOM to the existing release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RELEASE_TAG: ${{ inputs.release-tag }}
+          NAME: ${{ inputs.name }}
+        run: |
+          asset="$NAME.cdx.json"
+          existing=$(gh release view --repo "$GITHUB_REPOSITORY" --json assets -- "$RELEASE_TAG" |
+            jq -r --arg asset "$asset" 'any(.assets[]; .name == $asset and .state == "uploaded")')
+          if [[ "$existing" == true ]]; then
+            echo "Keeping existing release asset: $asset"
+          else
+            gh release upload --repo "$GITHUB_REPOSITORY" -- "$RELEASE_TAG" "$RUNNER_TEMP/sbom/$asset"
+          fi

@@ -1,0 +1,23 @@
+name: Test reusable SBOM workflow
+
+on:
+  pull_request:
+    paths:
+      - .github/workflows/sbom.yml
+      - .github/workflows/test-sbom.yml
+
+permissions:
+  contents: read
+  packages: read
+
+jobs:
+  source:
+    uses: ./.github/workflows/sbom.yml
+
+  image:
+    uses: ./.github/workflows/sbom.yml
+    with:
+      # Public multi-arch fixture: Syft v1.58.0's OCI index.
+      image: ghcr.io/anchore/syft@sha256:1be4f32a53fdf0e20751603b88a26853044648089a017cc5cad7f5778a9fda03
+      platform: linux/arm64
+      name: fixture-linux-arm64
